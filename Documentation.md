@@ -106,4 +106,4 @@ PUT: http://localhost:8081/order/{orderId}
 • DELETE Order URI: http://localhost:8081/order/{orderId}
 
 Client Side Overview
-The client side gives the consumer a UI for the application. The front-end design was done using HTML, CSS, JS, and JQuery. Handlebars JS library is used to connect our server with the client.
+The client side gives the consumer a UI for the application. The front-end design was done using HTML, CSS, JS, and JQuery. Ajax is used to connect our server with the client and Handlebars.js is used to create templates for server queries.
